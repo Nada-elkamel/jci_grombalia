@@ -668,13 +668,13 @@
   <script src="js/main.js"></script>
 
 
+
 <!-- EmailJS SDK -->
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Initialisation EmailJS
     emailjs.init({
         publicKey: "QPXgLUjfPvdq9SoYj"
     });
@@ -683,32 +683,33 @@ document.addEventListener("DOMContentLoaded", function () {
     const button = document.getElementById("contact-submit");
     const status = document.getElementById("contact-status");
 
-    if (!form || !button || !status) return;
+    if (!form || !button || !status) {
+        console.error("Formulaire ou éléments introuvables.");
+        return;
+    }
 
     form.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
         button.disabled = true;
-
         const originalText = button.innerHTML;
-
-        button.innerHTML =
-            '<span class="spinner-border spinner-border-sm me-2"></span> Envoi en cours...';
-
+        button.innerHTML = "Envoi en cours...";
         status.innerHTML = "";
 
-        // Identifiants EmailJS
         const SERVICE_ID = "service_t4q38ib";
         const NOTIFICATION_TEMPLATE = "template_pkwduvy";
         const AUTOREPLY_TEMPLATE = "template_ssc7fo8";
 
         let notificationSent = false;
+        let autoreplySent = false;
 
         try {
 
-            // 1. ENVOI DU MESSAGE À LA BOÎTE JCI
-            await emailjs.sendForm(
+            // PREMIER ENVOI : JCI GROMBALIA
+            console.log("Début notification JCI...");
+
+            const resultJCI = await emailjs.sendForm(
                 SERVICE_ID,
                 NOTIFICATION_TEMPLATE,
                 form
@@ -716,23 +717,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
             notificationSent = true;
 
-            console.log("Email envoyé à JCI Grombalia.");
+            console.log("Notification JCI :", resultJCI);
 
-            // 2. ENVOI DE L'AUTO-REPLY AU VISITEUR
-            await emailjs.sendForm(
+            // DEUXIÈME ENVOI : VISITEUR
+            console.log("Début auto-reply...");
+
+            const resultUser = await emailjs.sendForm(
                 SERVICE_ID,
                 AUTOREPLY_TEMPLATE,
                 form
             );
 
-            console.log("Email automatique envoyé au visiteur.");
+            autoreplySent = true;
 
-            // Confirmation
+            console.log("Auto-reply :", resultUser);
+
             status.innerHTML = `
                 <div class="alert alert-success">
-                    <i class="bi bi-check-circle-fill me-2"></i>
                     Votre message a été envoyé avec succès !
-                    L'équipe JCI Grombalia vous répondra prochainement.
                 </div>
             `;
 
@@ -742,19 +744,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
             console.error("Erreur EmailJS :", error);
 
-            if (notificationSent) {
-                status.innerHTML = `
-                    <div class="alert alert-warning">
-                        Votre message a bien été transmis à JCI Grombalia,
-                        mais l'email de confirmation n'a pas pu être envoyé.
-                    </div>
-                `;
-            } else {
+            if (!notificationSent) {
                 status.innerHTML = `
                     <div class="alert alert-danger">
-                        <i class="bi bi-exclamation-circle-fill me-2"></i>
-                        Une erreur est survenue lors de l'envoi.
-                        Veuillez réessayer ultérieurement.
+                        Impossible d'envoyer votre message à JCI.
+                        Veuillez réessayer.
+                    </div>
+                `;
+            } else if (!autoreplySent) {
+                status.innerHTML = `
+                    <div class="alert alert-warning">
+                        Votre message a été transmis à JCI,
+                        mais la confirmation automatique n'a pas été envoyée.
                     </div>
                 `;
             }
