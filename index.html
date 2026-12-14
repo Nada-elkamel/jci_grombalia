@@ -667,6 +667,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/main.js"></script>
 
+
 <!-- EmailJS SDK -->
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
@@ -682,13 +683,12 @@ document.addEventListener("DOMContentLoaded", function () {
     const button = document.getElementById("contact-submit");
     const status = document.getElementById("contact-status");
 
-    if (!form) return;
+    if (!form || !button || !status) return;
 
     form.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
-        // Éviter les doubles envois
         button.disabled = true;
 
         const originalText = button.innerHTML;
@@ -698,16 +698,36 @@ document.addEventListener("DOMContentLoaded", function () {
 
         status.innerHTML = "";
 
+        // Identifiants EmailJS
+        const SERVICE_ID = "service_t4q38ib";
+        const NOTIFICATION_TEMPLATE = "template_pkwduvy";
+        const AUTOREPLY_TEMPLATE = "template_ssc7fo8";
+
+        let notificationSent = false;
+
         try {
 
-            // Envoi du formulaire
+            // 1. ENVOI DU MESSAGE À LA BOÎTE JCI
             await emailjs.sendForm(
-                "service_t4q38ib",
-                "template_ssc7fo8",
+                SERVICE_ID,
+                NOTIFICATION_TEMPLATE,
                 form
             );
 
-            // Succès
+            notificationSent = true;
+
+            console.log("Email envoyé à JCI Grombalia.");
+
+            // 2. ENVOI DE L'AUTO-REPLY AU VISITEUR
+            await emailjs.sendForm(
+                SERVICE_ID,
+                AUTOREPLY_TEMPLATE,
+                form
+            );
+
+            console.log("Email automatique envoyé au visiteur.");
+
+            // Confirmation
             status.innerHTML = `
                 <div class="alert alert-success">
                     <i class="bi bi-check-circle-fill me-2"></i>
@@ -722,13 +742,22 @@ document.addEventListener("DOMContentLoaded", function () {
 
             console.error("Erreur EmailJS :", error);
 
-            status.innerHTML = `
-                <div class="alert alert-danger">
-                    <i class="bi bi-exclamation-circle-fill me-2"></i>
-                    Une erreur est survenue lors de l'envoi.
-                    Veuillez réessayer ultérieurement.
-                </div>
-            `;
+            if (notificationSent) {
+                status.innerHTML = `
+                    <div class="alert alert-warning">
+                        Votre message a bien été transmis à JCI Grombalia,
+                        mais l'email de confirmation n'a pas pu être envoyé.
+                    </div>
+                `;
+            } else {
+                status.innerHTML = `
+                    <div class="alert alert-danger">
+                        <i class="bi bi-exclamation-circle-fill me-2"></i>
+                        Une erreur est survenue lors de l'envoi.
+                        Veuillez réessayer ultérieurement.
+                    </div>
+                `;
+            }
 
         } finally {
 
@@ -741,6 +770,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+
 
 </body>
 </html>
