@@ -1,0 +1,82 @@
+/* ==========================================================================
+   JCI GROMBALIA - ADAPTATIONS RESPONSIVE (MOBILE, TABLETTE, DESKTOP)
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  body {
+    padding-top: 74px;
+  }
+
+  .navbar-logo {
+    height: 46px;
+  }
+
+  .jci-navbar .navbar-collapse {
+    background-color: var(--jci-white);
+    padding: 1rem;
+    border-radius: 14px;
+    margin-top: 0.75rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--jci-border);
+  }
+
+  .jci-navbar .nav-link.active::after {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 3.75rem 0 3.5rem;
+    text-align: center;
+  }
+
+  .hero-section .d-flex.flex-wrap {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+
+  .credo-card {
+    padding: 1.5rem;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .card-img-wrapper {
+    height: 190px;
+  }
+
+  .timeline-item {
+    padding-left: 48px;
+  }
+
+  html[dir="rtl"] .timeline-item {
+    padding-left: 0;
+    padding-right: 48px;
+  }
+
+  .timeline-wrapper::before {
+    left: 16px;
+  }
+
+  html[dir="rtl"] .timeline-wrapper::before {
+    left: auto;
+    right: 16px;
+  }
+
+  .timeline-dot {
+    left: 4px;
+    width: 26px;
+    height: 26px;
+  }
+
+  html[dir="rtl"] .timeline-dot {
+    left: auto;
+    right: 4px;
+  }
+}

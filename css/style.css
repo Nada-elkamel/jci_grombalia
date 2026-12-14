@@ -1,0 +1,759 @@
+/* ==========================================================================
+   JCI GROMBALIA - FEUILLE DE STYLE PRINCIPALE (IDENTITÉ VISUELLE OFFICIELLE)
+   ========================================================================== */
+
+:root {
+  /* Palette inspirée directement du logo JCI Grombalia + accent Jaune */
+  --jci-navy: #0A0E29;         /* Bleu foncé principal (texte JCI & fond institutionnel) */
+  --jci-navy-light: #151C48;   /* Nuance bleu nuit pour dégradés */
+  --jci-blue: #0097D7;         /* Bleu JCI secondaire (Grombalia & bouclier) */
+  --jci-blue-dark: #0077AC;    /* Bleu JCI survol */
+  --jci-teal: #65C2C2;         /* Turquoise/Aqua complémentaire du bouclier JCI */
+  --jci-gold: #F5B800;         /* Touche de jaune complémentaire pour mise en valeur */
+  --jci-gold-hover: #DDA400;   /* Jaune survol */
+  --jci-white: #FFFFFF;        /* Blanc pur */
+  --jci-bg-soft: #F4F8FB;      /* Blanc bleuté très léger pour respiration visuelle */
+  --jci-text: #1E293B;         /* Gris ardoise foncé lisible */
+  --jci-text-muted: #526075;   /* Texte secondaire */
+  --jci-border: #E2E8F0;       /* Bordures subtiles */
+
+  --shadow-sm: 0 4px 12px rgba(10, 14, 41, 0.05);
+  --shadow-md: 0 10px 30px rgba(10, 14, 41, 0.08);
+  --shadow-lg: 0 20px 45px rgba(10, 14, 41, 0.14);
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Typographie globale (FR: Plus Jakarta Sans / Montserrat | AR: Cairo) */
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--jci-text);
+  background-color: var(--jci-white);
+  line-height: 1.65;
+  overflow-x: hidden;
+  padding-top: 82px;
+}
+
+html[dir="rtl"] body {
+  font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--jci-navy);
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6 {
+  font-family: 'Cairo', sans-serif;
+}
+
+/* ==========================================================================
+   BARRE DE NAVIGATION
+   ========================================================================== */
+.jci-navbar {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(10, 14, 41, 0.06);
+  padding: 0.65rem 0;
+  transition: var(--transition);
+  z-index: 1030;
+}
+
+.jci-navbar.scrolled {
+  box-shadow: var(--shadow-md);
+  padding: 0.45rem 0;
+}
+
+.navbar-logo {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+  transition: var(--transition);
+}
+
+.jci-navbar .nav-link {
+  color: var(--jci-navy);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.55rem 0.95rem !important;
+  border-radius: 8px;
+  position: relative;
+  transition: var(--transition);
+}
+
+.jci-navbar .nav-link:hover,
+.jci-navbar .nav-link.active {
+  color: var(--jci-blue);
+  background-color: rgba(0, 151, 215, 0.08);
+}
+
+.jci-navbar .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: var(--jci-gold);
+}
+
+/* Bouton changement de langue FR / AR */
+.btn-lang-switch {
+  background-color: var(--jci-bg-soft);
+  color: var(--jci-navy);
+  border: 1px solid var(--jci-border);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: var(--transition);
+}
+
+.btn-lang-switch:hover {
+  background-color: var(--jci-navy);
+  color: var(--jci-white);
+  border-color: var(--jci-navy);
+}
+
+/* Boutons personnalisés JCI */
+.btn-jci-primary {
+  background-color: var(--jci-blue);
+  color: var(--jci-white);
+  border: none;
+  font-weight: 600;
+  padding: 0.75rem 1.6rem;
+  border-radius: 50px;
+  transition: var(--transition);
+}
+
+.btn-jci-primary:hover {
+  background-color: var(--jci-blue-dark);
+  color: var(--jci-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 151, 215, 0.3);
+}
+
+.btn-jci-gold {
+  background-color: var(--jci-gold);
+  color: var(--jci-navy);
+  border: none;
+  font-weight: 700;
+  padding: 0.6rem 1.35rem;
+  border-radius: 50px;
+  transition: var(--transition);
+}
+
+.btn-jci-gold:hover {
+  background-color: var(--jci-gold-hover);
+  color: var(--jci-navy);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 184, 0, 0.35);
+}
+
+.btn-jci-outline-light {
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  color: var(--jci-white);
+  font-weight: 600;
+  padding: 0.72rem 1.6rem;
+  border-radius: 50px;
+  transition: var(--transition);
+}
+
+.btn-jci-outline-light:hover {
+  background-color: var(--jci-white);
+  color: var(--jci-navy);
+  border-color: var(--jci-white);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   SECTION HERO & EN-TÊTES DE PAGES
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: linear-gradient(135deg, var(--jci-navy) 0%, var(--jci-navy-light) 55%, #004E7C 100%);
+  color: var(--jci-white);
+  padding: 5.5rem 0 5rem;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 151, 215, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -140px;
+  left: -100px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(101, 194, 194, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--jci-teal);
+  padding: 0.45rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.hero-slogan {
+  color: var(--jci-gold);
+  font-weight: 800;
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  letter-spacing: 0.5px;
+}
+
+.hero-image-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+  border: 4px solid rgba(255, 255, 255, 0.15);
+}
+
+.page-header {
+  background: linear-gradient(135deg, var(--jci-navy) 0%, #0E234E 65%, var(--jci-blue-dark) 100%);
+  color: var(--jci-white);
+  padding: 4.5rem 0 4rem;
+  position: relative;
+}
+
+.page-header h1 {
+  color: var(--jci-white);
+}
+
+/* ==========================================================================
+   SECTIONS GÉNÉRALES & TITRES
+   ========================================================================== */
+.section-padding {
+  padding: 5rem 0;
+}
+
+.bg-soft {
+  background-color: var(--jci-bg-soft);
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--jci-blue);
+  background-color: rgba(0, 151, 215, 0.1);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.35rem 0.95rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
+}
+
+.section-divider {
+  width: 64px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--jci-blue), var(--jci-gold));
+  border-radius: 2px;
+  margin: 0.85rem 0 1.25rem;
+}
+
+.section-divider.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================================================
+   SECTION CRÉDO JCI (BILINGUE FR / AR)
+   ========================================================================== */
+.credo-section {
+  background: linear-gradient(180deg, var(--jci-white) 0%, var(--jci-bg-soft) 100%);
+}
+
+.credo-card {
+  background-color: var(--jci-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--jci-border);
+  border-top: 5px solid var(--jci-gold);
+  padding: 2.5rem;
+  height: 100%;
+  transition: var(--transition);
+}
+
+.credo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.credo-card.credo-ar {
+  border-top-color: var(--jci-blue);
+  font-family: 'Cairo', sans-serif;
+}
+
+.credo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.credo-list li {
+  position: relative;
+  padding: 0.65rem 0 0.65rem 1.75rem;
+  border-bottom: 1px dashed var(--jci-border);
+  font-size: 1.02rem;
+  color: var(--jci-navy);
+  font-weight: 500;
+}
+
+.credo-list li:last-child {
+  border-bottom: none;
+}
+
+.credo-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--jci-gold);
+}
+
+.credo-ar .credo-list li {
+  padding: 0.65rem 1.75rem 0.65rem 0;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.credo-ar .credo-list li::before {
+  left: auto;
+  right: 0;
+  background-color: var(--jci-blue);
+}
+
+/* ==========================================================================
+   SECTION CHIFFRES CLÉS
+   ========================================================================== */
+.stats-banner {
+  background: linear-gradient(135deg, var(--jci-navy) 0%, #102554 100%);
+  color: var(--jci-white);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.stat-item {
+  text-align: center;
+  padding: 1rem;
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background-color: rgba(0, 151, 215, 0.18);
+  color: var(--jci-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.stat-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--jci-white);
+  line-height: 1.1;
+}
+
+.stat-label {
+  color: #CBD5E1;
+  font-size: 0.95rem;
+  margin-top: 0.4rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   CARTES RUBRIQUES, ACTIONS, RÉCOMPENSES & MANIFESTATIONS
+   (ZÉRO CHEVAUCHEMENT GARANTI : FLEXBOX + HAUTEURS PROPRES)
+   ========================================================================== */
+.jci-card {
+  background-color: var(--jci-white);
+  border: 1px solid var(--jci-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.jci-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(0, 151, 215, 0.35);
+}
+
+/* Conteneur d'image propre sans éléments flottants qui se chevauchent */
+.card-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background-color: var(--jci-navy);
+  flex-shrink: 0;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.jci-card:hover .card-img-wrapper img {
+  transform: scale(1.05);
+}
+
+/* Barre de badges placée dans le flux normal (jamais en superposition sur le texte) */
+.card-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.85rem 1.25rem 0;
+}
+
+.badge-jci-blue {
+  background-color: rgba(0, 151, 215, 0.12);
+  color: var(--jci-blue-dark);
+  font-weight: 700;
+  font-size: 0.76rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+}
+
+.badge-jci-navy {
+  background-color: var(--jci-navy);
+  color: var(--jci-white);
+  font-weight: 600;
+  font-size: 0.76rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+}
+
+.badge-jci-gold {
+  background-color: rgba(245, 184, 0, 0.2);
+  color: #7A5B00;
+  font-weight: 700;
+  font-size: 0.76rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+}
+
+.badge-jci-teal {
+  background-color: rgba(101, 194, 194, 0.2);
+  color: #165B5B;
+  font-weight: 700;
+  font-size: 0.76rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+}
+
+.jci-card-body {
+  padding: 1rem 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.jci-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--jci-navy);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.jci-card-date {
+  font-size: 0.85rem;
+  color: var(--jci-text-muted);
+  margin-bottom: 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.jci-card-text {
+  font-size: 0.94rem;
+  color: var(--jci-text-muted);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.jci-card-footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--jci-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Mise en valeur spéciale des distinctions majeures */
+.recompense-card.featured-award {
+  border: 2px solid var(--jci-gold);
+  box-shadow: 0 12px 32px rgba(245, 184, 0, 0.16);
+}
+
+/* ==========================================================================
+   BARRE DE FILTRES (ACTIONS, RÉCOMPENSES, MANIFESTATIONS)
+   ========================================================================== */
+.filter-panel {
+  background-color: var(--jci-white);
+  border: 1px solid var(--jci-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 2rem;
+}
+
+.filter-panel .form-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--jci-navy);
+  margin-bottom: 0.35rem;
+}
+
+.filter-panel .form-select,
+.filter-panel .form-control {
+  border-radius: 10px;
+  border-color: var(--jci-border);
+  padding: 0.6rem 0.9rem;
+  font-size: 0.92rem;
+}
+
+.filter-panel .form-select:focus,
+.filter-panel .form-control:focus {
+  border-color: var(--jci-blue);
+  box-shadow: 0 0 0 3px rgba(0, 151, 215, 0.15);
+}
+
+/* ==========================================================================
+   TIMELINE HISTORIQUE (COMPATIBLE LTR & RTL)
+   ========================================================================== */
+.timeline-wrapper {
+  position: relative;
+  padding: 1rem 0;
+}
+
+.timeline-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 24px;
+  width: 4px;
+  background: linear-gradient(180deg, var(--jci-blue), var(--jci-teal), var(--jci-gold));
+  border-radius: 2px;
+}
+
+html[dir="rtl"] .timeline-wrapper::before {
+  left: auto;
+  right: 24px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 64px;
+  margin-bottom: 2.5rem;
+}
+
+html[dir="rtl"] .timeline-item {
+  padding-left: 0;
+  padding-right: 64px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 11px;
+  top: 1.25rem;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--jci-navy);
+  border: 4px solid var(--jci-gold);
+  z-index: 2;
+}
+
+html[dir="rtl"] .timeline-dot {
+  left: auto;
+  right: 11px;
+}
+
+.timeline-card {
+  background-color: var(--jci-white);
+  border: 1px solid var(--jci-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.timeline-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--jci-blue);
+}
+
+/* ==========================================================================
+   FOOTER & UTILITAIRES
+   ========================================================================== */
+.jci-footer {
+  background-color: var(--jci-navy);
+  color: var(--jci-white);
+}
+
+.footer-title {
+  color: var(--jci-white);
+  font-size: 1.05rem;
+  margin-bottom: 1.1rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.footer-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 34px;
+  height: 3px;
+  background-color: var(--jci-gold);
+}
+
+html[dir="rtl"] .footer-title::after {
+  left: auto;
+  right: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-links a:hover {
+  color: var(--jci-gold);
+  padding-left: 4px;
+}
+
+html[dir="rtl"] .footer-links a:hover {
+  padding-left: 0;
+  padding-right: 4px;
+}
+
+.social-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--jci-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.social-circle:hover {
+  background-color: var(--jci-blue);
+  color: var(--jci-white);
+  transform: translateY(-3px);
+}
+
+.btn-back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--jci-blue);
+  color: var(--jci-white);
+  border: none;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+  z-index: 1020;
+}
+
+html[dir="rtl"] .btn-back-to-top {
+  right: auto;
+  left: 24px;
+}
+
+.btn-back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.btn-back-to-top:hover {
+  background-color: var(--jci-navy);
+  transform: translateY(-3px);
+}
+
+.gallery-thumb {
+  cursor: zoom-in;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.gallery-thumb:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+

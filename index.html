@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-fr="JCI Grombalia | Jeune Chambre Internationale de Grombalia" data-ar="الغرفة الفتية العالمية بقرمبالية | JCI Grombalia">JCI Grombalia | Jeune Chambre Internationale de Grombalia</title>
+  <meta name="description" content="Site officiel de la Jeune Chambre Internationale de Grombalia (JCI Grombalia). Leadership, citoyenneté active et développement des jeunes.">
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="JCI Grombalia | Jeune Chambre Internationale de Grombalia">
+  <meta property="og:description" content="Site officiel de la Jeune Chambre Internationale de Grombalia (JCI Grombalia). Leadership, citoyenneté active et développement des jeunes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/logo/logo-jci-grombalia.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/jci_mg.jpg">
+
+  <!-- Google Fonts : Montserrat, Plus Jakarta Sans & Cairo (Arabe) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Feuilles de style personnalisées JCI Grombalia -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- BARRE DE NAVIGATION FIXE -->
+  <header class="navbar navbar-expand-lg fixed-top jci-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html" aria-label="JCI Grombalia Accueil">
+        <img src="assets/images/logo/jci_mg.jpg" alt="Logo JCI Grombalia" class="navbar-logo">
+      </a>
+
+      <!-- Contrôles mobiles : Sélecteur de langue + Menu burger -->
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="btn btn-lang-switch" id="langToggleBtn" aria-label="Changer de langue">
+          <i class="bi bi-translate"></i>
+          <span class="lang-label">العربية</span>
+        </button>
+
+        <a href="index.html#contact" class="btn btn-jci-gold d-none d-sm-inline-flex align-items-center gap-1"
+           data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html"
+               data-fr="Accueil" data-ar="الرئيسية">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="pages/historique.html"
+               data-fr="Historique" data-ar="تاريخنا">Historique</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="pages/recompenses.html"
+               data-fr="Récompenses" data-ar="الجوائز والتتويجات">Récompenses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="pages/actions.html"
+               data-fr="Actions" data-ar="أنشطتنا ومشاريعنا">Actions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="pages/manifestations.html"
+               data-fr="Manifestations" data-ar="التظاهرات">Manifestations</a>
+          </li>
+          <li class="nav-item d-sm-none mt-2">
+            <a class="btn btn-jci-gold w-100" href="index.html#contact"
+               data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION HERO -->
+  <section class="hero-section">
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal-up">
+          <div class="hero-badge mb-3">
+            <i class="bi bi-shield-check"></i>
+            <span data-fr="Organisation Locale Membre • JCI Tunisia" data-ar="منظمة محلية عضو • الغرفة الفتية العالمية بتونس">
+              Organisation Locale Membre • JCI Tunisia
+            </span>
+          </div>
+
+          <h1 class="display-4 fw-extrabold text-white mb-2" data-fr="JCI Grombalia" data-ar="الغرفة الفتية العالمية بقرمبالية">
+            JCI Grombalia
+          </h1>
+
+          <p class="hero-slogan mb-3">« Fuel Your Greatness »</p>
+
+          <p class="lead text-white-50 mb-4"
+             data-fr="La Jeune Chambre Internationale de Grombalia rassemble des jeunes citoyens actifs engagés pour développer leur leadership, impulser des projets à fort impact communautaire et bâtir un avenir durable."
+             data-ar="تجمع الغرفة الفتية العالمية بقرمبالية شباباً مواطنين فاعلين ملتزمين بتطوير مهاراتهم القيادية، وإطلاق مشاريع ذات أثر مجتمعي ملموس لبناء مستقبل مستدام.">
+            La Jeune Chambre Internationale de Grombalia rassemble des jeunes citoyens actifs engagés pour développer leur leadership, impulser des projets à fort impact communautaire et bâtir un avenir durable.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="pages/historique.html" class="btn btn-jci-gold btn-lg"
+               data-fr="Découvrir notre histoire" data-ar="اكتشف تاريخنا">
+              Découvrir notre histoire
+            </a>
+            <a href="pages/actions.html" class="btn btn-jci-outline-light btn-lg"
+               data-fr="Explorer nos actions" data-ar="استكشف أنشطتنا">
+              Explorer nos actions
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal-up">
+          <div class="hero-image-card">
+            <img src="assets/images/actions/jci_hero.jpg"
+                 alt="JCI Grombalia - Jeunes Citoyens Actifs"
+                 class="img-fluid w-100">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION PRÉSENTATION, VISION & MISSION -->
+  <section class="section-padding" id="presentation">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal-up">
+          <span class="section-tag" data-fr="Qui sommes-nous ?" data-ar="من نحن؟">Qui sommes-nous ?</span>
+          <h2 class="display-6 mb-2"
+              data-fr="Un laboratoire de jeunes leaders à Grombalia"
+              data-ar="مختبر للقادة الشباب في قرمبالية">
+            Un laboratoire de jeunes leaders à Grombalia
+          </h2>
+          <div class="section-divider"></div>
+          <p class="text-muted mb-3"
+             data-fr="Affiliée à la JCI Tunisia et au réseau mondial Junior Chamber International (JCI), la JCI Grombalia offre aux jeunes âgés de 18 à 40 ans un cadre dynamique d'apprentissage par l'action."
+             data-ar="تنتسب الغرفة الفتية العالمية بقرمبالية إلى الغرفة الفتية العالمية بتونس والشبكة الدولية (JCI)، وتوفر للشباب من 18 إلى 40 سنة إطاراً ديناميكياً للتعلم بالممارسة والعمل الميداني.">
+            Affiliée à la JCI Tunisia et au réseau mondial Junior Chamber International (JCI), la JCI Grombalia offre aux jeunes âgés de 18 à 40 ans un cadre dynamique d'apprentissage par l'action.
+          </p>
+          <p class="text-muted mb-0"
+             data-fr="À travers la formation continue, l'entrepreneuriat, la coopération internationale et l'engagement citoyen, nos membres conçoivent des solutions concrètes aux défis locaux."
+             data-ar="من خلال التكوين المستمر، ريادة الأعمال، التعاون الدولي والمواطنة الفاعلة، يبتكر أعضاؤنا حلولاً ملموسة للتحديات المحلية.">
+            À travers la formation continue, l'entrepreneuriat, la coopération internationale et l'engagement citoyen, nos membres conçoivent des solutions concrètes aux défis locaux.
+          </p>
+        </div>
+
+        <div class="col-lg-6 reveal-up">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="jci-card p-4">
+                <div class="stat-icon mb-3" style="background: rgba(0, 151, 215, 0.12); color: var(--jci-blue);">
+                  <i class="bi bi-eye-fill"></i>
+                </div>
+                <h4 class="h5 mb-2" data-fr="Notre Vision" data-ar="رؤيتنا">Notre Vision</h4>
+                <p class="text-muted small mb-0"
+                   data-fr="Être le principal réseau mondial de jeunes citoyens actifs créateurs de changement positif."
+                   data-ar="أن نكون الشبكة العالمية الرائدة للشباب المواطنين الفاعلين وصانعي التغيير الإيجابي.">
+                  Être le principal réseau mondial de jeunes citoyens actifs créateurs de changement positif.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="jci-card p-4">
+                <div class="stat-icon mb-3" style="background: rgba(245, 184, 0, 0.18); color: var(--jci-navy);">
+                  <i class="bi bi-compass-fill"></i>
+                </div>
+                <h4 class="h5 mb-2" data-fr="Notre Mission" data-ar="مهمتنا">Notre Mission</h4>
+                <p class="text-muted small mb-0"
+                   data-fr="Offrir aux jeunes des opportunités de développement du leadership qui leur permettront de créer des changements positifs."
+                   data-ar="توفير فرص تطوير القيادة للشباب لتمكينهم من إحداث تغييرات إيجابية في مجتمعهم.">
+                  Offrir aux jeunes des opportunités de développement du leadership qui leur permettront de créer des changements positifs.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="jci-card p-4 border-start border-4" style="border-left-color: var(--jci-teal) !important;">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="stat-icon mb-0 flex-shrink-0" style="background: rgba(101, 194, 194, 0.2); color: var(--jci-navy);">
+                    <i class="bi bi-people-fill"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-1" data-fr="4 Domaines d'Opportunités" data-ar="مجالات الفرص الأربعة">4 Domaines d'Opportunités</h4>
+                    <p class="text-muted small mb-0"
+                       data-fr="Développement individuel • Impact communautaire • Affaires & Entrepreneuriat • Coopération internationale."
+                       data-ar="التطوير الفردي • التأثير المجتمعي • الأعمال وريادة الأعمال • التعاون الدولي.">
+                      Développement individuel • Impact communautaire • Affaires & Entrepreneuriat • Coopération internationale.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION CRÉDO JCI (FRANÇAIS & ARABE) -->
+  <section class="section-padding credo-section" id="credo">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5 reveal-up">
+        <span class="section-tag" data-fr="Nos Valeurs Fondamentales" data-ar="قيمنا الأساسية">Nos Valeurs Fondamentales</span>
+        <h2 class="display-6" data-fr="Le Crédo de la JCI" data-ar="ميثاق الغرفة الفتية العالمية">Le Crédo de la JCI</h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <!-- Carte Crédo Français -->
+        <div class="col-lg-6 reveal-up">
+          <div class="credo-card" dir="ltr" lang="fr">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <span class="badge-jci-gold">Version Française</span>
+              <i class="bi bi-quote fs-2 text-warning"></i>
+            </div>
+            <h3 class="h4 mb-3">Nous croyons :</h3>
+            <ul class="credo-list">
+              <li>Que la foi en Dieu donne un sens réel à notre existence.</li>
+              <li>Que la fraternité entre humains dépasse les frontières des nations.</li>
+              <li>Que la liberté des personnes et l'initiative économique favorisent la justice économique.</li>
+              <li>Que l'autorité repose sur la loi plutôt que sur l'arbitraire.</li>
+              <li>Que l'être humain constitue la plus grande richesse.</li>
+              <li>Que servir l'humanité est la plus noble mission d'une vie.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Carte Crédo Arabe -->
+        <div class="col-lg-6 reveal-up">
+          <div class="credo-card credo-ar" dir="rtl" lang="ar">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <span class="badge-jci-blue">النسخة العربية</span>
+              <i class="bi bi-quote fs-2 text-info"></i>
+            </div>
+            <h3 class="h4 mb-3">نحن نعتقد:</h3>
+            <ul class="credo-list">
+              <li>أن الإيمان باللّه يعطي للحياة معناها الحقيقي،</li>
+              <li>أن التآخي البشري يفوق سيادة الدول،</li>
+              <li>أن الاجتهاد وحرية الأفراد يضمنان العدالة الاجتماعية والاقتصادية،</li>
+              <li>أن قيادة الشعوب تعتمد القانون وترفض التعسف والحيف،</li>
+              <li>أن الذات البشرية هي أهم المكاسب وأغناها،</li>
+              <li>أن خدمة الإنسان هي أنبل عمل في الحياة.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION CHIFFRES CLÉS (COMPTEURS ANIMÉS) -->
+  <section class="py-5">
+    <div class="container reveal-up">
+      <div class="stats-banner">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-people-fill"></i></div>
+              <div class="stat-number counter-value" data-target="30" data-prefix="+">+30</div>
+              <div class="stat-label" data-fr="Membres actifs & sénateurs" data-ar="عضو فاعل وشيخ غرفة">Membres actifs & sénateurs</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+              <div class="stat-number counter-value" data-target="50" data-prefix="+">+50</div>
+              <div class="stat-label" data-fr="Actions réalisées" data-ar="نشاط ومشروع منجز">Actions réalisées</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-trophy-fill"></i></div>
+              <div class="stat-number counter-value" data-target="15" data-prefix="+">+15</div>
+              <div class="stat-label" data-fr="Récompenses & prix" data-ar="جائزة وتكريم">Récompenses & prix</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-calendar-event-fill"></i></div>
+              <div class="stat-number counter-value" data-target="30" data-prefix="+">+30</div>
+              <div class="stat-label" data-fr="Manifestations zonales & nationales" data-ar="تظاهرة جهوية ووطنية">Manifestations zonales & nationales</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION NOS RUBRIQUES (4 GRANDES RUBRIQUES) -->
+  <section class="section-padding bg-soft">
+    <div class="container">
+      <div class="text-center mb-5 reveal-up">
+        <span class="section-tag" data-fr="Explorer JCI Grombalia" data-ar="اكتشف الغرفة">Explorer JCI Grombalia</span>
+        <h2 class="display-6" data-fr="Nos Grandes Rubriques" data-ar="أقسامنا الرئيسية">Nos Grandes Rubriques</h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Rubrique 1 : Historique -->
+        <div class="col-md-6 col-lg-3 reveal-up">
+          <article class="jci-card">
+            <div class="card-img-wrapper">
+              <img src="assets/images/historique/history.png" alt="Historique JCI Grombalia" loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-navy"><i class="bi bi-clock-history me-1"></i> <span data-fr="Parcours" data-ar="المسيرة">Parcours</span></span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title" data-fr="Historique" data-ar="تاريخنا">Historique</h3>
+              <p class="jci-card-text"
+                 data-fr="Découvrez la fondation de notre OLM, les présidents successifs et les étapes marquantes de notre évolution."
+                 data-ar="تعرّف على تأسيس منظمتنا المحلية، الرؤساء المتعاقبين وأبرز محطات تطورنا.">
+                Découvrez la fondation de notre OLM, les présidents successifs et les étapes marquantes de notre évolution.
+              </p>
+              <div class="jci-card-footer">
+                <a href="pages/historique.html" class="btn btn-jci-primary btn-sm w-100"
+                   data-fr="Consulter l'historique" data-ar="استعراض التاريخ">
+                  Consulter l'historique
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Rubrique 2 : Récompenses -->
+        <div class="col-md-6 col-lg-3 reveal-up">
+          <article class="jci-card">
+            <div class="card-img-wrapper">
+              <img src="assets/images/recompenses/recomense.jpg" alt="Récompenses JCI Grombalia" loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-gold"><i class="bi bi-trophy me-1"></i> <span data-fr="Excellence" data-ar="التميز">Excellence</span></span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title" data-fr="Récompenses" data-ar="الجوائز والتتويجات">Récompenses</h3>
+              <p class="jci-card-text"
+                 data-fr="Retrouvez les prix, trophées et distinctions qui saluent l'impact et le dynamisme de la JCI Grombalia."
+                 data-ar="اطلع على الجوائز والدروع التقديرية التي تتوج أثر وديناميكية الغرفة الفتية العالمية بقرمبالية.">
+                Retrouvez les prix, trophées et distinctions qui saluent l'impact et le dynamisme de la JCI Grombalia.
+              </p>
+              <div class="jci-card-footer">
+                <a href="pages/recompenses.html" class="btn btn-jci-primary btn-sm w-100"
+                   data-fr="Voir nos récompenses" data-ar="مشاهدة الجوائز">
+                  Voir nos récompenses
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Rubrique 3 : Actions -->
+        <div class="col-md-6 col-lg-3 reveal-up">
+          <article class="jci-card">
+            <div class="card-img-wrapper">
+              <img src="assets/images/actions/action.jpg" alt="Actions JCI Grombalia" loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-blue"><i class="bi bi-rocket-takeoff me-1"></i> <span data-fr="Projets" data-ar="مشاريع">Projets</span></span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title" data-fr="Actions" data-ar="أنشطتنا ومشاريعنا">Actions</h3>
+              <p class="jci-card-text"
+                 data-fr="Explorez nos projets communautaires, cycles de formation et initiatives citoyennes avec recherche et filtres."
+                 data-ar="استكشف مشاريعنا المجتمعية، دوراتنا التكوينية ومبادراتنا المواطنية مع إمكانية البحث والتصفية.">
+                Explorez nos projets communautaires, cycles de formation et initiatives citoyennes avec recherche et filtres.
+              </p>
+              <div class="jci-card-footer">
+                <a href="pages/actions.html" class="btn btn-jci-primary btn-sm w-100"
+                   data-fr="Explorer les actions" data-ar="استكشاف الأنشطة">
+                  Explorer les actions
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Rubrique 4 : Manifestations -->
+        <div class="col-md-6 col-lg-3 reveal-up">
+          <article class="jci-card">
+            <div class="card-img-wrapper">
+              <img src="assets/images/manifestations/manifestation.png" alt="Manifestations JCI Grombalia" loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-teal"><i class="bi bi-globe-africa me-1"></i> <span data-fr="Réseau JCI" data-ar="شبكة JCI">Réseau JCI</span></span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title" data-fr="Manifestations" data-ar="التظاهرات">Manifestations</h3>
+              <p class="jci-card-text"
+                 data-fr="Suivez la participation active de nos membres aux Assises de Zone, Congrès Nationaux et Académies."
+                 data-ar="تابع المشاركة الفاعلة لأعضائنا في الاجتماعات الجهوية، المؤتمرات الوطنية والأكاديميات.">
+                Suivez la participation active de nos membres aux Assises de Zone, Congrès Nationaux et Académies.
+              </p>
+              <div class="jci-card-footer">
+                <a href="pages/manifestations.html" class="btn btn-jci-primary btn-sm w-100"
+                   data-fr="Voir les manifestations" data-ar="عرض التظاهرات">
+                  Voir les manifestations
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+<section class="section-padding" id="contact">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+
+      <!-- COLONNE GAUCHE : FORMULAIRE -->
+      <div class="col-lg-7">
+        <div class="jci-card p-3 p-md-4">
+
+          <form id="contact-form">
+            <div class="row g-2">
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold mb-1"
+                       data-fr="Nom & Prénom"
+                       data-ar="الاسم واللقب">Nom & Prénom</label>
+                <input type="text" name="nom" class="form-control"
+                       placeholder="Votre nom complet"
+                       data-placeholder-fr="Votre nom complet"
+                       data-placeholder-ar="أدخل اسمك الكامل" required>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold mb-1"
+                       data-fr="Adresse Email"
+                       data-ar="البريد الإلكتروني">Adresse Email</label>
+                <input type="email" name="email" class="form-control"
+                       placeholder="exemple@email.com"
+                       data-placeholder-fr="exemple@email.com"
+                       data-placeholder-ar="example@email.com" required>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label fw-semibold mb-1"
+                       data-fr="Objet"
+                       data-ar="الموضوع">Objet</label>
+                <input type="text" name="objet" class="form-control"
+                       placeholder="Adhésion, partenariat, renseignement..."
+                       data-placeholder-fr="Adhésion, partenariat, renseignement..."
+                       data-placeholder-ar="انخراط، شراكة، استفسار..." required>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label fw-semibold mb-1"
+                       data-fr="Message"
+                       data-ar="الرسالة">Message</label>
+                <textarea name="message" rows="3" class="form-control"
+                          placeholder="Votre message à l'équipe JCI Grombalia..."
+                          data-placeholder-fr="Votre message à l'équipe JCI Grombalia..."
+                          data-placeholder-ar="اكتب رسالتك إلى فريق الغرفة الفتية العالمية بقرمبالية..."
+                          required></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" id="contact-submit"
+                        class="btn btn-jci-primary px-4">
+                  <i class="bi bi-send-fill me-2"></i>
+                  <span data-fr="Envoyer le message"
+                        data-ar="إرسال الرسالة">Envoyer le message</span>
+                </button>
+              </div>
+
+              <div class="col-12">
+                <div id="contact-status" role="status"
+                     aria-live="polite"></div>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- COLONNE DROITE : COORDONNÉES -->
+      <div class="col-lg-5">
+
+        <div class="jci-card p-4">
+
+          <h4 class="mb-3"
+              data-fr="Nos coordonnées"
+              data-ar="معلومات الاتصال">
+            Nos coordonnées
+          </h4>
+
+          <p class="text-muted mb-4"
+             data-fr="Une question ? Une proposition de partenariat ? N'hésitez pas à nous contacter."
+             data-ar="لديك سؤال أو اقتراح شراكة؟ لا تتردد في التواصل معنا.">
+            Une question ? Une proposition de partenariat ?
+            N'hésitez pas à nous contacter.
+          </p>
+
+          <!-- Adresse -->
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="stat-icon mb-0"
+                 style="width:48px;height:48px;flex-shrink:0;">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <strong class="d-block"
+                      data-fr="Notre adresse"
+                      data-ar="عنواننا">Notre adresse</strong>
+              <span class="text-muted small"
+                    data-fr="Grombalia, Nabeul, Tunisie"
+                    data-ar="قرمبالية، نابل، تونس">
+                Grombalia, Nabeul, Tunisie
+              </span>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="stat-icon mb-0"
+                 style="width:48px;height:48px;flex-shrink:0;">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div>
+              <strong class="d-block"
+                      data-fr="Email officiel"
+                      data-ar="البريد الإلكتروني الرسمي">
+                Email officiel
+              </strong>
+              <a href="mailto:grombalia.jcitunisie@gmail.com"
+                 class="text-muted small text-decoration-none">
+                grombalia.jcitunisie@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Organisation -->
+          <div class="d-flex align-items-center gap-3">
+            <div class="stat-icon mb-0"
+                 style="width:48px;height:48px;flex-shrink:0;">
+              <i class="bi bi-globe2"></i>
+            </div>
+            <div>
+              <strong class="d-block"
+                      data-fr="Organisation"
+                      data-ar="المنظمة">Organisation</strong>
+              <span class="text-muted small">
+                Junior Chamber International
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- PIED DE PAGE (FOOTER) -->
+  <footer class="jci-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-white border-opacity-10">
+        <!-- Colonne 1 : Identité -->
+        <div class="col-lg-4 col-md-6">
+          <div class="bg-white d-inline-block p-2 rounded-3 mb-3">
+            <img src="assets/images/logo/jci_mg.jpg" alt="Logo JCI Grombalia" height="52">
+          </div>
+          <p class="text-white-50 mb-3"
+             data-fr="Jeune Chambre Internationale de Grombalia — Organisation locale de jeunes citoyens actifs œuvrant pour le leadership, l'impact communautaire et le développement durable."
+             data-ar="الغرفة الفتية العالمية بقرمبالية — منظمة محلية للشباب المواطنين الفاعلين تعمل من أجل القيادة، التأثير المجتمعي والتنمية المستدامة.">
+            Jeune Chambre Internationale de Grombalia — Organisation locale de jeunes citoyens actifs œuvrant pour le leadership, l'impact communautaire et le développement durable.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://www.facebook.com/JCIGrombalia" target="_blank" rel="noopener" class="social-circle" aria-label="Facebook JCI Grombalia">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/jci_grombalia/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram JCI Grombalia">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/jci-grombalia-b32a262b7/" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn JCI Grombalia">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonne 2 : Liens rapides -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title" data-fr="Navigation" data-ar="روابط سريعة">Navigation</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="index.html" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+            <li><a href="pages/historique.html" data-fr="Historique" data-ar="تاريخنا">Historique</a></li>
+            <li><a href="pages/recompenses.html" data-fr="Récompenses" data-ar="الجوائز والتتويجات">Récompenses</a></li>
+            <li><a href="pages/actions.html" data-fr="Actions" data-ar="أنشطتنا ومشاريعنا">Actions</a></li>
+            <li><a href="pages/manifestations.html" data-fr="Manifestations" data-ar="التظاهرات">Manifestations</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 : Crédo & Valeurs -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title" data-fr="Notre Devise" data-ar="شعارنا">Notre Devise</h5>
+          <p class="text-warning fw-bold mb-2">« Fuel Your Greatness »</p>
+          <p class="text-white-50 small mb-0"
+             data-fr="Offrir aux jeunes leaders les opportunités de développement qui leur permettront de créer des changements positifs."
+             data-ar="توفير فرص التطوير للقادة الشباب لتمكينهم من إحداث تغييرات إيجابية في مجتمعهم.">
+            Offrir aux jeunes leaders les opportunités de développement qui leur permettront de créer des changements positifs.
+          </p>
+        </div>
+
+        <!-- Colonne 4 : Coordonnées -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title" data-fr="Coordonnées" data-ar="معلومات التواصل">Coordonnées</h5>
+          <ul class="list-unstyled text-white-50 footer-contact">
+            <li class="d-flex align-items-start gap-2 mb-2">
+              <i class="bi bi-geo-alt-fill text-info mt-1"></i>
+              <span data-fr="Grombalia, Gouvernorat de Nabeul, Tunisie" data-ar="قرمبالية، ولاية نابل، تونس">Grombalia, Gouvernorat de Nabeul, Tunisie</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-envelope-fill text-info"></i>
+              <a href="mailto:grombalia.jcitunisie@gmail.com" class="text-white-50 text-decoration-none">grombalia.jcitunisie@gmail.com</a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright dynamique -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 text-white-50 small">
+        <p class="mb-2 mb-md-0">
+          &copy; <span id="currentYear"></span> <strong>JCI Grombalia</strong>.
+          <span data-fr="Tous droits réservés." data-ar="جميع الحقوق محفوظة.">Tous droits réservés.</span>
+        </p>
+        <p class="mb-0" data-fr="Jeune Chambre Internationale de Grombalia — JCI Tunisia" data-ar="الغرفة الفتية العالمية بقرمبالية — تونس">
+          Jeune Chambre Internationale de Grombalia — JCI Tunisia
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX UNIVERSELLE POUR LES GALERIES -->
+  <div class="modal fade" id="imageLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content bg-dark border-0">
+        <div class="modal-header border-0">
+          <h6 class="modal-title text-white" id="lightboxCaption"></h6>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body text-center p-2">
+          <img src="" id="lightboxImg" class="img-fluid rounded" alt="Aperçu agrandi">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOUTON RETOUR EN HAUT -->
+  <button id="backToTopBtn" class="btn-back-to-top" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Initialisation EmailJS
+    emailjs.init({
+        publicKey: "QPXgLUjfPvdq9SoYj"
+    });
+
+    const form = document.getElementById("contact-form");
+    const button = document.getElementById("contact-submit");
+    const status = document.getElementById("contact-status");
+
+    if (!form) return;
+
+    form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        // Éviter les doubles envois
+        button.disabled = true;
+
+        const originalText = button.innerHTML;
+
+        button.innerHTML =
+            '<span class="spinner-border spinner-border-sm me-2"></span> Envoi en cours...';
+
+        status.innerHTML = "";
+
+        try {
+
+            // Envoi du formulaire
+            await emailjs.sendForm(
+                "service_t4q38ib",
+                "template_ssc7fo8",
+                form
+            );
+
+            // Succès
+            status.innerHTML = `
+                <div class="alert alert-success">
+                    <i class="bi bi-check-circle-fill me-2"></i>
+                    Votre message a été envoyé avec succès !
+                    L'équipe JCI Grombalia vous répondra prochainement.
+                </div>
+            `;
+
+            form.reset();
+
+        } catch (error) {
+
+            console.error("Erreur EmailJS :", error);
+
+            status.innerHTML = `
+                <div class="alert alert-danger">
+                    <i class="bi bi-exclamation-circle-fill me-2"></i>
+                    Une erreur est survenue lors de l'envoi.
+                    Veuillez réessayer ultérieurement.
+                </div>
+            `;
+
+        } finally {
+
+            button.disabled = false;
+            button.innerHTML = originalText;
+
+        }
+
+    });
+
+});
+</script>
+
+</body>
+</html>

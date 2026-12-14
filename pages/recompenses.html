@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-fr="Récompenses & Distinctions | JCI Grombalia" data-ar="الجوائز والتتويجات | الغرفة الفتية العالمية بقرمبالية">Récompenses & Distinctions | JCI Grombalia</title>
+  <meta name="description" content="Découvrez les prix, trophées et distinctions obtenus par la JCI Grombalia aux niveaux zonal et national.">
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Récompenses & Distinctions | JCI Grombalia">
+  <meta property="og:description" content="Découvrez les prix, trophées et distinctions obtenus par la JCI Grombalia aux niveaux zonal et national.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/images/logo/logo-jci-grombalia.jpg">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo/jci_mg.jpg">
+
+  <!-- Google Fonts : Montserrat, Plus Jakarta Sans & Cairo (Arabe) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Feuilles de style personnalisées JCI Grombalia -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <!-- BARRE DE NAVIGATION FIXE -->
+  <header class="navbar navbar-expand-lg fixed-top jci-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="../index.html" aria-label="JCI Grombalia Accueil">
+        <img src="../assets/images/logo/jci_mg.jpg" alt="Logo JCI Grombalia" class="navbar-logo">
+      </a>
+
+      <!-- Contrôles mobiles : Sélecteur de langue + Menu burger -->
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="btn btn-lang-switch" id="langToggleBtn" aria-label="Changer de langue">
+          <i class="bi bi-translate"></i>
+          <span class="lang-label">العربية</span>
+        </button>
+
+        <a href="../index.html#contact" class="btn btn-jci-gold d-none d-sm-inline-flex align-items-center gap-1"
+           data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link " href="../index.html"
+               data-fr="Accueil" data-ar="الرئيسية">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="historique.html"
+               data-fr="Historique" data-ar="تاريخنا">Historique</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="recompenses.html"
+               data-fr="Récompenses" data-ar="الجوائز والتتويجات">Récompenses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="actions.html"
+               data-fr="Actions" data-ar="أنشطتنا ومشاريعنا">Actions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="manifestations.html"
+               data-fr="Manifestations" data-ar="التظاهرات">Manifestations</a>
+          </li>
+          <li class="nav-item d-sm-none mt-2">
+            <a class="btn btn-jci-gold w-100" href="../index.html#contact"
+               data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="hero-badge mb-3"><i class="bi bi-trophy-fill"></i> <span data-fr="Palmarès & Excellence" data-ar="سجل التميز">Palmarès & Excellence</span></span>
+      <h1 class="display-5 mb-2" data-fr="Nos Récompenses & Distinctions" data-ar="الجوائز والتتويجات">Nos Récompenses & Distinctions</h1>
+      <p class="lead text-white-50 mb-0"
+         data-fr="Les distinctions qui récompensent l'engagement, la créativité et l'impact des projets de la JCI Grombalia."
+         data-ar="التتويجات والجوائز التي تكرّم التزام وإبداع وأثر مشاريع الغرفة الفتية العالمية بقرمبالية.">
+        Les distinctions qui récompensent l'engagement, la créativité et l'impact des projets de la JCI Grombalia.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-soft">
+    <div class="container">
+
+      <!-- FILTRES RÉCOMPENSES -->
+      <div class="filter-panel reveal-up">
+        <div class="row g-3 align-items-end">
+          <div class="col-md-4">
+            <label for="searchAwardInput" class="form-label" data-fr="Rechercher un prix" data-ar="البحث عن جائزة">Rechercher un prix</label>
+            <input type="text" id="searchAwardInput" class="form-control"
+                   placeholder="Nom du prix ou description..."
+                   data-placeholder-fr="Nom du prix ou description..."
+                   data-placeholder-ar="اسم الجائزة أو الوصف...">
+          </div>
+          <div class="col-md-3">
+            <label for="filterAwardYear" class="form-label" data-fr="Année" data-ar="السنة">Année</label>
+            <select id="filterAwardYear" class="form-select">
+              <option value="all" data-fr="Toutes les années" data-ar="جميع السنوات">Toutes les années</option>
+            </select>
+          </div>
+          
+          <div class="col-md-2">
+            <button type="button" id="resetAwardsFilters" class="btn btn-outline-secondary w-100 rounded-3 py-2">
+              <i class="bi bi-arrow-counterclockwise me-1"></i>
+              <span data-fr="Réinitialiser" data-ar="إعادة ضبط">Réinitialiser</span>
+            </button>
+          </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+          <span id="awardsResultCount" class="fw-bold text-primary small">3 résultats trouvés</span>
+          
+        </div>
+      </div>
+
+      <!-- GRILLE DES RÉCOMPENSES -->
+      <div class="row g-4" id="recompensesGrid">
+
+        <!-- RÉCOMPENSE 1 (EXEMPLE - MISE EN VALEUR) : Début -->
+        <div class="col-md-6 col-lg-4 recompense-item">
+          <article class="jci-card recompense-card featured-award"
+                   data-year="2026"
+                   data-category="Distinction Zonale">
+            <div class="card-img-wrapper">
+              <img src="../assets/images/recompenses/top1_spit3.jpg"
+                   alt="Prix National - Distinction JCI Grombalia"
+                   class="gallery-thumb"  
+                   data-caption="Distinction Zonale"
+                   loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-navy">2026</span>
+              <span class="badge-jci-blue" data-fr="Distinction Zonale" data-ar="تتويج جهوي">Distinction Zonale</span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title"
+                  data-fr="TOP 1 – Programme SPI 3ème trimestre 2026"
+                  data-ar="TOP 1 – برنامج SPI للربع الثالث من عام 2026">
+                TOP 1 – Programme SPI
+              </h3>
+              <p class="jci-card-text"
+                 data-fr="Une première place qui récompense l’engagement et l’excellence de notre action au sein du programme SPI."
+                 data-ar="مركز أول يُعدّ تتويجاً للالتزام والتميز في عملنا ضمن برنامج SPI.">
+Une première place qui récompense l’engagement et l’excellence de notre action au sein du programme SPI.              </p>
+             
+            </div>
+          </article>
+        </div>
+        <!-- RÉCOMPENSE 1 : Fin -->
+
+       
+        <!-- RÉCOMPENSE 1 (EXEMPLE - MISE EN VALEUR) : Début -->
+        <div class="col-md-6 col-lg-4 recompense-item">
+          <article class="jci-card recompense-card featured-award"
+                   data-year="2026"
+                   data-category="Distinction Zonale">
+            <div class="card-img-wrapper">
+              <img src="../assets/images/recompenses/top1hddT32026.jpg"
+                   alt="Prix National - Distinction JCI Grombalia"
+                   class="gallery-thumb"  
+                   data-caption="Distinction Zonale"
+                   loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-navy">2026</span>
+              <span class="badge-jci-blue" data-fr="Distinction Zonale" data-ar="تتويج جهوي">Distinction Zonale</span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title"
+                  data-fr="TOP 1 – Meilleure Initiative HDD 3ème trimestre 2026"
+                  data-ar="المركز الأول – أفضل مبادرة HDD – الربع الثالث من عام 2026">
+               TOP 1 – Meilleure Initiative HDD
+              </h3>
+              <p class="jci-card-text"
+                 data-fr="Une distinction qui valorise une initiative remarquable en faveur du développement et de l’impact communautaire."
+                 data-ar="تكريمٌ يُثَمّنُ مبادرةً متميّزةً تصبُّ في صالح التنمية والأثر المجتمعي.">
+                Une distinction qui valorise une initiative remarquable en faveur du développement et de l’impact communautaire
+              </p>
+             
+            </div>
+          </article>
+        </div>
+        <!-- RÉCOMPENSE 1 : Fin -->
+         <!-- RÉCOMPENSE 1 (EXEMPLE - MISE EN VALEUR) : Début -->
+        <div class="col-md-6 col-lg-4 recompense-item">
+          <article class="jci-card recompense-card featured-award"
+                   data-year="2026"
+                   data-category="Distinction Zonale">
+            <div class="card-img-wrapper">
+              <img src="../assets/images/recompenses/top3riseT32026.jpg"
+                   alt="Prix National - Distinction JCI Grombalia"
+                   class="gallery-thumb"  
+                   data-caption="Distinction Zonale"
+                   loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-navy">2026</span>
+              <span class="badge-jci-blue" data-fr="Distinction Zonale" data-ar="تتويج جهوي">Distinction Zonale</span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title"
+                  data-fr=" TOP 3 – Programme RISE 3ème trimestre 2026"
+                  data-ar="أفضل 3 – برنامج RISE، الربع الثالث من عام 2026">
+                TOP 3 – Programme RISE
+              </h3>
+              <p class="jci-card-text"
+                 data-fr="Une reconnaissance qui salue notre engagement pour l’autonomisation, l'inclusion et le développement de notre communauté."
+                 data-ar="اعتراف يحيي التزامنا بتمكين مجتمعنا وإدماجه وتطويره.">
+Une reconnaissance qui salue notre engagement pour l’autonomisation, l'inclusion et le développement de notre communauté              </p>
+             
+            </div>
+          </article>
+        </div>
+        <!-- RÉCOMPENSE 1 : Fin -->
+
+         <!-- RÉCOMPENSE 1 (EXEMPLE - MISE EN VALEUR) : Début -->
+        <div class="col-md-6 col-lg-4 recompense-item">
+          <article class="jci-card recompense-card featured-award"
+                   data-year="2026"
+                   data-category="Distinction Zonale">
+            <div class="card-img-wrapper">
+              <img src="../assets/images/recompenses/top1meilleurprogthemezonalt32026.jpg"
+                   alt="Prix National - Distinction JCI Grombalia"
+                   class="gallery-thumb"  
+                   data-caption="Distinction Zonale"
+                   loading="lazy">
+            </div>
+            <div class="card-meta-strip">
+              <span class="badge-jci-navy">2026</span>
+              <span class="badge-jci-blue" data-fr="Distinction Zonale" data-ar="تتويج جهوي">Distinction Zonale</span>
+            </div>
+            <div class="jci-card-body">
+              <h3 class="jci-card-title"
+                  data-fr=" TOP 1 – Meilleur Programme dans le cadre du Thème Zonal 3ème Trimestre 2026"
+                  data-ar="المرتبة الأولى – أفضل برنامج في إطار الموضوع النطاقي">
+                TOP 1 – Meilleur Programme dans le cadre du Thème Zonal
+              </h3>
+              <p class="jci-card-text"
+                 data-fr="Une distinction qui récompense la qualité de notre programme et notre engagement dans la réalisation des objectifs du Thème Zonal."
+                 data-ar="تكريمٌ يُثَمّن جودة برنامجنا والتزامنا بتحقيق أهداف المحور المَناطقي.">
+Une distinction qui récompense la qualité de notre programme et notre engagement dans la réalisation des objectifs du Thème Zonal.             
+            </div>
+          </article>
+        </div>
+        <!-- RÉCOMPENSE 1 : Fin -->
+
+      </div>
+
+      <div id="noAwardsMessage" class="text-center py-5 d-none">
+        <h4 data-fr="Aucune récompense trouvée" data-ar="لم يتم العثور على أي جائزة">Aucune récompense trouvée</h4>
+      </div>
+
+      <div class="text-center mt-5">
+        <button type="button" id="loadMoreAwardsBtn" class="btn btn-jci-gold px-4 d-none"
+                data-fr="Charger plus de récompenses" data-ar="تحميل المزيد من الجوائز">
+          Charger plus de récompenses
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIED DE PAGE (FOOTER) -->
+  <footer class="jci-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-white border-opacity-10">
+        <!-- Colonne 1 : Identité -->
+        <div class="col-lg-4 col-md-6">
+          <div class="bg-white d-inline-block p-2 rounded-3 mb-3">
+            <img src="../assets/images/logo/jci_mg.jpg" alt="Logo JCI Grombalia" height="52">
+          </div>
+          <p class="text-white-50 mb-3"
+             data-fr="Jeune Chambre Internationale de Grombalia — Organisation locale de jeunes citoyens actifs œuvrant pour le leadership, l'impact communautaire et le développement durable."
+             data-ar="الغرفة الفتية العالمية بقرمبالية — منظمة محلية للشباب المواطنين الفاعلين تعمل من أجل القيادة، التأثير المجتمعي والتنمية المستدامة.">
+            Jeune Chambre Internationale de Grombalia — Organisation locale de jeunes citoyens actifs œuvrant pour le leadership, l'impact communautaire et le développement durable.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://www.facebook.com/JCIGrombalia" target="_blank" rel="noopener" class="social-circle" aria-label="Facebook JCI Grombalia">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/jci_grombalia/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram JCI Grombalia">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/jci-grombalia-b32a262b7/" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn JCI Grombalia">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonne 2 : Liens rapides -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title" data-fr="Navigation" data-ar="روابط سريعة">Navigation</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="../index.html" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+            <li><a href="historique.html" data-fr="Historique" data-ar="تاريخنا">Historique</a></li>
+            <li><a href="recompenses.html" data-fr="Récompenses" data-ar="الجوائز والتتويجات">Récompenses</a></li>
+            <li><a href="actions.html" data-fr="Actions" data-ar="أنشطتنا ومشاريعنا">Actions</a></li>
+            <li><a href="manifestations.html" data-fr="Manifestations" data-ar="التظاهرات">Manifestations</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 : Crédo & Valeurs -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title" data-fr="Notre Devise" data-ar="شعارنا">Notre Devise</h5>
+          <p class="text-warning fw-bold mb-2">« Fuel Your Greatness »</p>
+          <p class="text-white-50 small mb-0"
+             data-fr="Offrir aux jeunes leaders les opportunités de développement qui leur permettront de créer des changements positifs."
+             data-ar="توفير فرص التطوير للقادة الشباب لتمكينهم من إحداث تغييرات إيجابية في مجتمعهم.">
+            Offrir aux jeunes leaders les opportunités de développement qui leur permettront de créer des changements positifs.
+          </p>
+        </div>
+
+        <!-- Colonne 4 : Coordonnées -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title" data-fr="Coordonnées" data-ar="معلومات التواصل">Coordonnées</h5>
+          <ul class="list-unstyled text-white-50 footer-contact">
+            <li class="d-flex align-items-start gap-2 mb-2">
+              <i class="bi bi-geo-alt-fill text-info mt-1"></i>
+              <span data-fr="Grombalia, Gouvernorat de Nabeul, Tunisie" data-ar="قرمبالية، ولاية نابل، تونس">Grombalia, Gouvernorat de Nabeul, Tunisie</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-envelope-fill text-info"></i>
+              <a href="mailto:grombalia.jcitunisie@gmail.com" class="text-white-50 text-decoration-none">grombalia.jcitunisie@gmail.com</a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright dynamique -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 text-white-50 small">
+        <p class="mb-2 mb-md-0">
+          &copy; <span id="currentYear"></span> <strong>JCI Grombalia</strong>.
+          <span data-fr="Tous droits réservés." data-ar="جميع الحقوق محفوظة.">Tous droits réservés.</span>
+        </p>
+        <p class="mb-0" data-fr="Jeune Chambre Internationale de Grombalia — JCI Tunisia" data-ar="الغرفة الفتية العالمية بقرمبالية — تونس">
+          Jeune Chambre Internationale de Grombalia — JCI Tunisia
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX UNIVERSELLE POUR LES GALERIES -->
+  <div class="modal fade" id="imageLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content bg-dark border-0">
+        <div class="modal-header border-0">
+          <h6 class="modal-title text-white" id="lightboxCaption"></h6>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body text-center p-2">
+          <img src="" id="lightboxImg" class="img-fluid rounded" alt="Aperçu agrandi">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOUTON RETOUR EN HAUT -->
+  <button id="backToTopBtn" class="btn-back-to-top" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/filters.js"></script>
+  <script src="../js/recompenses.js"></script>
+</body>
+</html>
